@@ -1,7 +1,7 @@
 # Wiki
 The bot's gained some new features that you can use in varying levels of complexity - from simple to having full control over what you want to see! Here's a quick rundown of how to use the bot.
 
-Page Contents:
+### Contents:
 1. [Subscribing](https://github.com/TGWaffles/cryopodbot/wiki/Information#subscribing)
 2. [Unsubscribing](https://github.com/TGWaffles/cryopodbot/wiki/Information#unsubscribing)
 3. [Listing Subscriptions](https://github.com/TGWaffles/cryopodbot/wiki/Information#listing-subscriptions)
