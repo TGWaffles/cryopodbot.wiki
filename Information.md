@@ -1,6 +1,12 @@
 # Wiki
 The bot's gained some new features that you can use in varying levels of complexity - from simple to having full control over what you want to see! Here's a quick rundown of how to use the bot.
 
+Page Contents:
+1. [Subscribing](https://github.com/TGWaffles/cryopodbot/wiki/Information#subscribing)
+2. [Unsubscribing](https://github.com/TGWaffles/cryopodbot/wiki/Information#unsubscribing)
+3. [Listing Subscriptions](https://github.com/TGWaffles/cryopodbot/wiki/Information#listing-subscriptions)
+4. [Bot Information](https://github.com/TGWaffles/cryopodbot/wiki/Information#information-about-the-bot)
+
 ## Subscribing
 You can either message the bot (/u/CryopodBot) the text 'subscribe' alone, in the body (the title is unimportant) and it'll subscribe you as it did before to everything Klok does. [Here's a link to do that.](https://np.reddit.com/message/compose/?to=CryopodBot&subject=Subscribe&message=Subscribe)
 
